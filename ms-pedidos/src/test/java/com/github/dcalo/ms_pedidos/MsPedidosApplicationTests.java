@@ -1,4 +1,4 @@
-package com.github.dcaloo.ms_pedidos;
+package com.github.dcalo.ms_pedidos;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
